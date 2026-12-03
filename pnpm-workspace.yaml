@@ -1,4 +1,7 @@
 minimumReleaseAge: 20160
+minimumReleaseAgeExclude:
+  # Remove on or after 2026-12-13, once cross-spawn 7.1.0 (published 2026-11-28) clears the 14-day minimumReleaseAge.
+  - cross-spawn@7.1.0
 shamefullyHoist: true
 overrides:
   "@intlify/message-compiler": ^11.4.14
