@@ -4,8 +4,8 @@ minimumReleaseAgeExclude:
   - cross-spawn@7.1.0
 shamefullyHoist: true
 overrides:
-  "@intlify/message-compiler": ^11.4.14
-  "@intlify/shared@>=11.0.0 <11.4.14": 11.4.16
+  "@intlify/message-compiler": 11.4.22
+  "@intlify/shared@>=11.0.0 <11.4.22": 11.4.22
   brace-expansion@<1.1.21: 1.1.21
   brace-expansion@>=2.0.0 <2.1.7: 2.1.7
   brace-expansion@>=4.0.0 <5.0.12: 5.0.12
