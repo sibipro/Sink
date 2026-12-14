@@ -85,7 +85,6 @@ export default defineNuxtConfig({
       strictMessage: false,
       escapeHtml: true,
     },
-    lazy: true,
     strategy: 'no_prefix',
     detectBrowserLanguage: {
       useCookie: true,
