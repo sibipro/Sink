@@ -20,7 +20,7 @@ overrides:
   source-map-js@<1.2.2: 1.2.2
   tar: ^7.5.4
   undici@<6.29.1: 6.29.1
-  vite@<=6.4.4: 6.4.5
+  vite@<6.4.6: 6.4.6
   ws@<8.21.0: 8.21.0
 allowBuilds:
   '@parcel/watcher': false
