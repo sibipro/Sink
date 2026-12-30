@@ -1,7 +1,4 @@
-minimumReleaseAge: 20160
-minimumReleaseAgeExclude:
-  # Remove on or after 2027-01-10, once 1.5.0 clears the 14-day minimumReleaseAge.
-  - node-forge@1.5.0
+minimumReleaseAge: 4320
 shamefullyHoist: true
 overrides:
   "@intlify/message-compiler": 11.4.22
